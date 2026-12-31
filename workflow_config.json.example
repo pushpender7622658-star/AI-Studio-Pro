@@ -1,0 +1,14 @@
+{
+  "nodes": {
+    "positive": "6",
+    "negative": "7",
+    "seed": "3",
+    "image": "10"
+  },
+  "fields": {
+    "positive": "text",
+    "negative": "text",
+    "seed": "seed",
+    "image": "image"
+  }
+}
